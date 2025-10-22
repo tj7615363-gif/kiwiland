@@ -1,0 +1,113 @@
+/* Estilos para el sistema mejorado */
+.contador-mensajes {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.badge.nuevo {
+    background: #ff4444;
+    color: white;
+}
+
+.badge.leido {
+    background: #28a745;
+    color: white;
+}
+
+.filtros {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.filtro-btn {
+    padding: 8px 16px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.filtro-btn.active {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.sin-mensajes {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 40px;
+}
+
+/* Mejoras para los mensajes */
+.mensaje-item {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.mensaje-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.mensaje-item.no-leido {
+    border-left: 4px solid #28a745;
+    background: linear-gradient(135deg, #f8fff8, #ffffff);
+}
+
+.mensaje-item.leido {
+    border-left: 4px solid #6c757d;
+    opacity: 0.8;
+}
+
+.mensaje-item.enviado {
+    border-left: 4px solid #007bff;
+}
+
+/* Botones mejorados */
+.btn-small {
+    padding: 6px 12px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: background 0.3s;
+}
+
+.btn-small:hover {
+    background: #218838;
+}
+
+/* Estados visuales */
+.estado {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+.mensaje-item.no-leido .estado {
+    background: #d4edda;
+    color: #155724;
+}
+
+.mensaje-item.leido .estado {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.mensaje-item.enviado .estado {
+    background: #cce7ff;
+    color: #004085;
+}

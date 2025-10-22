@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil del Profesional</title>
+    <link rel="stylesheet" href="../css/resena.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">TrabajoSoluciones</h1>
+            <div class="nav-links">
+                <a href="../index.php">Inicio</a>
+                <a href="busqueda.html">Buscar</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="profesional-header">
+            <h2>Juan Pérez</h2>
+            <p class="especialidad">Especialista en Construcción Residencial</p>
+            <p class="calificacion">⭐ 4.5/5 (25 reseñas)</p>
+        </div>
+
+        <div class="profesional-info">
+            <div class="info-card">
+                <h3>Información del Profesional</h3>
+                <p><strong>Experiencia:</strong> 5 años en construcción</p>
+                <p><strong>Tarifa:</strong> $25 por hora</p>
+                <p><strong>Disponibilidad:</strong> Disponible</p>
+                <p><strong>Ubicación:</strong> Ciudad Central</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Descripción</h3>
+                <p>Especializado en construcción de viviendas y remodelaciones. Trabajo garantizado y con altos estándares de calidad.</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Contactar</h3>
+                <p>¿Interesado en trabajar con este profesional?</p>
+                <a href="contactar_profesional.html?id=1" class="btn-primary">Contactar al Profesional</a>
+            </div>
+        </div>
+
+        <!-- FORMULARIO PARA AÑADIR RESEÑA -->
+        <div class="info-card">
+            <h3>Dejar una Reseña</h3>
+            <form action="../controllers/agregar_resena.php" method="POST">
+                <input type="hidden" name="profesional_id" value="1">
+                
+                <div class="form-group">
+                    <label>Tu Nombre:</label>
+                    <input type="text" name="nombre_cliente" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Calificación:</label>
+                    <select name="puntuacion" required>
+                        <option value="">Selecciona una puntuación</option>
+                        <option value="5">⭐⭐⭐⭐⭐ (5) Excelente</option>
+                        <option value="4">⭐⭐⭐⭐ (4) Muy Bueno</option>
+                        <option value="3">⭐⭐⭐ (3) Bueno</option>
+                        <option value="2">⭐⭐ (2) Regular</option>
+                        <option value="1">⭐ (1) Malo</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Tu Reseña:</label>
+                    <textarea name="comentario" rows="4" placeholder="Comparte tu experiencia..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary">Enviar Reseña</button>
+            </form>
+        </div>
+
+        <!-- LISTA DE RESEÑAS EXISTENTES -->
+        <div class="trabajos-anteriores">
+            <h3>Reseñas de Clientes</h3>
+            
+            <div class="resena-item">
+                <div class="resena-header">
+                    <strong>Ana López</strong>
+                    <span class="estrellas">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p>"Excelente trabajo, muy profesional y puntual. Recomendado 100%"</p>
+                <small>Publicado el 15 de Octubre, 2024</small>
+            </div>
+            
+            <div class="resena-item">
+                <div class="resena-header">
+                    <strong>Carlos Rodríguez</strong>
+                    <span class="estrellas">⭐⭐⭐⭐</span>
+                </div>
+                <p>"Buen trabajo, cumplió con lo acordado. Un poco lento pero de buena calidad."</p>
+                <small>Publicado el 10 de Octubre, 2024</small>
+            </div>
+            
+            <div class="resena-item">
+                <div class="resena-header">
+                    <strong>María García</strong>
+                    <span class="estrellas">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p>"Increíble atención al detalle. Superó mis expectativas."</p>
+                <small>Publicado el 5 de Octubre, 2024</small>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

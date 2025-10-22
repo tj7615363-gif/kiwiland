@@ -1,0 +1,322 @@
+/* perfil_profesional.css */
+.perfil-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Header del Perfil */
+.perfil-header {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    gap: 30px;
+}
+
+.avatar-grande {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,123,255,0.3);
+}
+
+.perfil-info {
+    flex: 1;
+}
+
+.perfil-info h1 {
+    margin: 0 0 5px 0;
+    color: #333;
+    font-size: 28px;
+}
+
+.especialidad-principal {
+    margin: 0 0 20px 0;
+    color: #007bff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.estadisticas {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 15px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.valor {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.label {
+    font-size: 14px;
+    color: #666;
+}
+
+.estado-disponibilidad {
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.estado-disponibilidad.disponible {
+    background: #d4edda;
+    color: #155724;
+}
+
+.estado-disponibilidad.ocupado {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.estado-disponibilidad.no-disponible {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.perfil-acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-contactar, .btn-volver {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-contactar {
+    background: #28a745;
+    color: white;
+}
+
+.btn-contactar:hover {
+    background: #218838;
+    transform: translateY(-2px);
+}
+
+.btn-volver {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-volver:hover {
+    background: #545b62;
+}
+
+/* Secciones del Perfil */
+.perfil-secciones {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.seccion {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.seccion h2 {
+    margin: 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #eee;
+    font-size: 20px;
+    color: #333;
+}
+
+.seccion-contenido {
+    padding: 20px;
+}
+
+/* Sobre el Profesional */
+.descripcion {
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.experiencia {
+    margin-bottom: 20px;
+}
+
+.experiencia h4, .categorias h4 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    background: #e9ecef;
+    color: #495057;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+}
+
+/* Portfolio */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.portfolio-item {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover {
+    transform: scale(1.05);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.portfolio-placeholder {
+    width: 100%;
+    height: 100px;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.portfolio-info {
+    padding: 10px;
+}
+
+.portfolio-info h5 {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+}
+
+.portfolio-info p {
+    margin: 0 0 5px 0;
+    font-size: 12px;
+    color: #666;
+}
+
+.portfolio-info small {
+    color: #999;
+    font-size: 11px;
+}
+
+/* Información de Contacto */
+.info-contacto, .verificaciones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contacto-item, .verificacion-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+}
+
+.contacto-item .icono, .verificacion-item .icono {
+    font-size: 18px;
+}
+
+/* Reseñas */
+.resena {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.resena:last-child {
+    border-bottom: none;
+}
+
+.resena-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.estrella {
+    color: #ffc107;
+}
+
+.comentario {
+    font-style: italic;
+    color: #555;
+    margin: 0 0 8px 0;
+    line-height: 1.4;
+}
+
+.cliente {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+    font-weight: bold;
+}
+
+.sin-resenas {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .perfil-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .estadisticas {
+        justify-content: center;
+    }
+    
+    .perfil-secciones {
+        grid-template-columns: 1fr;
+    }
+    
+    .perfil-acciones {
+        flex-direction: row;
+        justify-content: center;
+    }
+}

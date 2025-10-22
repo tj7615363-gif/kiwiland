@@ -1,0 +1,40 @@
+/* Estilos para reseñas */
+.resena-item {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 4px solid #007bff;
+}
+
+.resena-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.estrellas {
+    color: #ffc107;
+    font-size: 1.2rem;
+}
+
+.resena-item p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.resena-item small {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Estilos para el formulario de reseña */
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+}
