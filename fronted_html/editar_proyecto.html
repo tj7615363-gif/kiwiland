@@ -4,59 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/editar_proyecto.css">
     <title>Editar Proyecto</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            background: #f5f5f5;
-        }
-        .container {
-            max-width: 600px;
-            margin: 0 auto;
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        .form-group {
-            margin-bottom: 15px;
-        }
-        label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: bold;
-        }
-        input, select, textarea {
-            width: 100%;
-            padding: 8px;
-            border: 1px solid #ddd;
-            border-radius: 4px;
-            box-sizing: border-box;
-        }
-        textarea {
-            height: 100px;
-            resize: vertical;
-        }
-        button {
-            background: #28a745;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-            margin-right: 10px;
-        }
-        button:hover {
-            background: #218838;
-        }
-        .btn-cancelar {
-            background: #6c757d;
-        }
-        .btn-cancelar:hover {
-            background: #545b62;
-        }
-    </style>
+    
 </head>
 <body>
     <div class="container">
@@ -106,64 +56,6 @@
         </form>
     </div>
 
-    <script>
-        // Obtener ID del proyecto de la URL
-        const urlParams = new URLSearchParams(window.location.search);
-        const proyectoId = urlParams.get('id');
-        
-        if (!proyectoId) {
-            alert('Error: No se especificó el proyecto a editar');
-            window.location.href = 'proyectos_disponibles.html';
-        } else {
-            // Cargar datos del proyecto
-            cargarProyecto(proyectoId);
-        }
-        
-        function cargarProyecto(id) {
-            fetch(`../controllers/obtener_proyecto.php?id=${id}`)
-                .then(response => response.text())
-                .then(data => {
-                    if (data.startsWith('error')) {
-                        alert('Error al cargar el proyecto');
-                        window.location.href = 'proyectos_disponibles.html';
-                    } else {
-                        const proyecto = JSON.parse(data);
-                        document.getElementById('proyecto_id').value = proyecto.id;
-                        document.getElementById('titulo').value = proyecto.titulo;
-                        document.getElementById('descripcion').value = proyecto.descripcion;
-                        document.getElementById('categoria_id').value = proyecto.categoria_id;
-                        document.getElementById('presupuesto_estimado').value = proyecto.presupuesto_estimado;
-                        document.getElementById('ubicacion').value = proyecto.ubicacion;
-                    }
-                })
-                .catch(error => {
-                    alert('Error de conexión');
-                });
-        }
-        
-        // Manejar envío del formulario
-        document.getElementById('formEditarProyecto').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const formData = new FormData(this);
-            
-            fetch('../controllers/actualizar_proyecto.php', {
-                method: 'POST',
-                body: formData
-            })
-            .then(response => response.text())
-            .then(resultado => {
-                if (resultado === 'exito') {
-                    alert('✅ Proyecto actualizado correctamente');
-                    window.location.href = 'proyectos_disponibles.html';
-                } else {
-                    alert('❌ Error al actualizar el proyecto');
-                }
-            })
-            .catch(error => {
-                alert('❌ Error de conexión');
-            });
-        });
-    </script>
+    <script src="../js/editar_proyecto.js"></script>
 </body>
 </html>
